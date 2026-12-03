@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Leonida Map</string>
+    <string name="nav_map">Carte</string>
+    <string name="nav_vehicles">Véhicules</string>
+    <string name="nav_missions">Missions</string>
+    <string name="filter_all">Tous</string>
+    <string name="filter_vehicles">Véhicules</string>
+    <string name="filter_missions">Missions</string>
+    <string name="filter_remaining">À faire</string>
+    <string name="search_map_placeholder">Chercher un véhicule, une mission, une zone…</string>
+    <string name="search_vehicles_placeholder">Filtrer par nom, modèle ou quartier…</string>
+    <string name="search_missions_placeholder">Rechercher une mission secondaire…</string>
+    <string name="action_set_waypoint">Repère GPS</string>
+    <string name="action_clear_waypoint">Retirer GPS</string>
+    <string name="action_mark_found">Marquer trouvé</string>
+    <string name="action_found_badge">Trouvé</string>
+    <string name="action_launch_mission">Lancer la mission</string>
+    <string name="action_replay_mission">Rejouer la mission</string>
+    <string name="action_locate_on_map">Voir sur la carte</string>
+    <string name="cd_map_canvas">Carte interactive de l\'État de Leonida</string>
+    <string name="cd_zoom_in">Zoomer sur la carte</string>
+    <string name="cd_zoom_out">Dézoomer sur la carte</string>
+    <string name="cd_recenter_map">Recentrer la carte</string>
+    <string name="cd_toggle_labels">Afficher ou masquer les noms de quartiers</string>
+    <string name="cd_close_sheet">Fermer la fiche</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_reset_progress">Réinitialiser la progression</string>
+    <string name="reset_dialog_title">Réinitialiser la progression ?</string>
+    <string name="reset_dialog_message">Tous les véhicules découverts, missions terminées et gains seront remis à zéro sur cet appareil.</string>
+    <string name="reset_dialog_confirm">Réinitialiser</string>
+    <string name="reset_dialog_cancel">Annuler</string>
+</resources>

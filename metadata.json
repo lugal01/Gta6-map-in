@@ -1,0 +1,6 @@
+{
+  "name": "Leonida Map",
+  "description": "Carte interactive de Leonida (GTA 6) avec points d'intérêt des véhicules cachés, coordonnées GPS et missions secondaires interactives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
